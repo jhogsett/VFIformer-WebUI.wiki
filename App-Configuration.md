@@ -1,8 +1,7 @@
-# App Configuration
-
-App configuration is set via `config.yaml`
+## App configuration is set via `config.yaml`
 
 ### Notable settings
+
 - model (parameter passed to VFIformer)
   - path to the VFIformer downloaded model
 - gpu_ids (parameter passed to VFIformer)
@@ -20,3 +19,26 @@ App configuration is set via `config.yaml`
 - interpolate_settings\[gif_duration\]
   - total time in ms for the animated GIF preview
   - default is 3000
+
+### All Settings
+
+```YAML
+directories:
+  working: "./temp"
+  output_interpolation: "./output/interpolation"
+  output_inflation: "./output/inflation"
+  output_search: "./output/search"
+model: "./pretrained_models/pretrained_VFIformer/net_220.pth"
+gpu_ids: "0"
+auto_launch_browser: True
+server_port: 7862
+server_name: "0.0.0.0"
+interpolate_settings:
+  gif_duration: 3000
+  create_gif: True
+  create_zip: True
+  create_txt: True
+user_interface:
+  theme: "default"
+  css_file: "webui.css"
+```
