@@ -1,4 +1,4 @@
-![example](https://user-images.githubusercontent.com/825994/217553208-8b482d9a-4567-4af4-918d-a5938f709215.gif)
+![screenshot](https://user-images.githubusercontent.com/825994/217553187-206fd34a-fc8f-4239-9ba5-4eb56e478dc5.png)
 
 - Click the upper left panel or drag and drop a *before* frame
 - Do the same for the lower left panel, for an *after* frame
