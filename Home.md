@@ -4,7 +4,7 @@ Welcome to the VFIformer-WebUI wiki!
 
 [[Using VFIformer-WebUI]]
 
-[[Using Command Line Tools]]
+[[Command Line Tools]]
 
 [[FAQ]]
 
