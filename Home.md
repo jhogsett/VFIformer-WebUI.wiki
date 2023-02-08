@@ -6,5 +6,7 @@ Welcome to the VFIformer-WebUI wiki!
 
 [[Command Line Tools]]
 
+[[App Configuration]]
+
 [[FAQ]]
 
