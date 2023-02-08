@@ -12,5 +12,5 @@ The application can be started in any of these ways:
 
 [[Video Inflation]]
 
-[[Tool]]
+[[Tools]]
 
