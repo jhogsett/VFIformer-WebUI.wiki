@@ -1,4 +1,4 @@
-## Video Inflation
+![image](https://user-images.githubusercontent.com/825994/217652121-54c00cb2-f00b-4574-a564-273e2b8d060c.png)
 
 - Enter Input and Output directories
   - The Input directory should contain a sequence of video frame PNG files
