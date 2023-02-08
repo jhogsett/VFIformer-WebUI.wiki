@@ -1,6 +1,7 @@
 Welcome to the VFIformer-WebUI wiki!
 
-Installing VFIformer-WebUI
+[[Installing VFIformer-WebUI]]
+
 
 Using VFIformer-WebUI
 
