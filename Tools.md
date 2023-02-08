@@ -1,4 +1,6 @@
-## Tools - Resequence Files
+![image](https://user-images.githubusercontent.com/825994/217652393-dccd753d-b4bb-4851-a7f5-19d48260a08e.png)
+
+Resequencing Files
 
 - Enter a path to the files to be resequenced
 - Enter a file type
