@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/825994/217652393-dccd753d-b4bb-4851-a7f5-19d48260a08e.png)
 
-Resequencing Files
+Resequence video frame files for import into video editing software
 
 - Enter a path to the files to be resequenced
 - Enter a file type
