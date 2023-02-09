@@ -15,7 +15,7 @@ Search for a frame at a precise time between two frames and return the closest m
 
 Example: Find the frame precisely at sqrt(2)/2 of the way between two frames:
 
-- Use sample images *images/image0.png* and *images/image1.png*
+- Use sample images *images/image0.png* and *images/image2.png*
 - Set search depth to *50*
 - Set minimum and maximum targets to *0.7071067811865476*, *0.7071067811865477*
 - Click Interpolate
