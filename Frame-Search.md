@@ -22,4 +22,4 @@ Example: Find the frame precisely at sqrt(2)/2 of the way between two frames:
 - The frame file *frame@0.707106781186547.png* is synthesized
   - Progress can be checked in the console
   - On my system, the search took 28 seconds and reached the maximum depth of 50 splits at 1.77 it/s
-  - To render this frame using the normal Deep Interpolation process would take the equivalent of 36 million years!
+  - To render this frame using the normal Deep Interpolation process would take 36 million years!
