@@ -1,5 +1,7 @@
 ![screenshot](https://user-images.githubusercontent.com/825994/217553187-206fd34a-fc8f-4239-9ba5-4eb56e478dc5.png)
 
+Divide the time between two frames to any depth, see an animation of result and download the new frames
+
 - Click the upper left panel or drag and drop a *before* frame
 - Do the same for the lower left panel, for an *after* frame
   - sample images can be found in the `images` directory
