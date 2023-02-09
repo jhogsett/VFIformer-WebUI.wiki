@@ -17,9 +17,9 @@ Example: Find the frame precisely at sqrt(2)/2 of the way between two frames:
 
 - Use sample images *images/image0.png* and *images/image1.png*
 - Set search depth to *50*
-- Set minimum and maximum targets to *0.7071067812*, *0.7071067813*
+- Set minimum and maximum targets to *0.7071067811865476*, *0.7071067811865477*
 - Click Interpolate
-- The frame file *frame@0.7071067812357796.png* is synthesized
+- The frame file *frame@0.707106781186547.png* is synthesized
   - Progress can be checked in the console
-  - On my system, the search took 15 seconds and reached a depth of 36 splits at 2.27 it/s
-  - To render this frame using the normal Deep Interpolation process would take the equivalent of 5,000 years!
+  - On my system, the search took 28 seconds and reached the maximum depth of 50 splits at 1.77 it/s
+  - To render this frame using the normal Deep Interpolation process would take the equivalent of 36 million years!
