@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/825994/217733364-14130e35-18aa-4bd3-922c-cbb65e88c8bb.png)
+![image](https://user-images.githubusercontent.com/825994/217753102-fdaff7da-e331-416d-9ee5-5a1db08e66a5.png)
 
 Search for a frame at a precise time between two frames and return the closest match
 
