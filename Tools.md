@@ -13,7 +13,8 @@ Resequence video frame files for import into video editing software
 - Enter an integer step
   - 1 is a typical value
   - a different value might be useful in special situations
-  - I used this in a [video](https://www.youtube.com/watch?v=rOiALIN805w) to overlay a set of watermarked *real* frames on top of an inflated set of video frames, where I needed each frame to be the next 32nd frame in the overall sequence
+    - I used this in a [video](https://www.youtube.com/watch?v=rOiALIN805w) to overlay a set of watermarked *real* frames on top of an inflated set of video frames, where I needed each frame to be the next 32nd frame in the overall sequence
+    - It could also be used to keep only changed frames from a video where each frame was repeated the same number of times
 - Enter a number padding
   - -1 (automatic) is a typical value
   - this determines the zero-fill of the sequential number, and is used to ensure the frames are alphanumeric-sortable
