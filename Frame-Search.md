@@ -1,4 +1,3 @@
-![Screenshot_20230217_031935-900w](https://user-images.githubusercontent.com/825994/219825384-e6a424e3-6fdb-46f3-938a-956f92829aad.PNG)
 
 Search for a frame at a precise time between two frames and return the closest match
 
