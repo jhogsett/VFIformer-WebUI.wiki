@@ -1,4 +1,6 @@
 
+![Screenshot_20230217_031935-900w](https://user-images.githubusercontent.com/825994/219825504-8c495240-12ba-4718-bfb3-d11a1752772a.PNG)
+
 Search for a frame at a precise time between two frames and return the closest match
 
 - Click the upper left panel or drag and drop a *before* frame
