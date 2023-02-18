@@ -1,4 +1,5 @@
-![screenshot](https://user-images.githubusercontent.com/825994/217553187-206fd34a-fc8f-4239-9ba5-4eb56e478dc5.png)
+
+![Screenshot_20230217_031421-900w](https://user-images.githubusercontent.com/825994/219824616-7340049a-3bbd-44b1-a2c5-a80b6d2a8195.PNG)
 
 Divide the time between two frames to any depth, see an animation of result and download the new frames
 
