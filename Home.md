@@ -1,17 +1,17 @@
 ### VFIformer-WebUI 
 #### Advanced AI-Based Movie Restoration
 
-| Features | &nbsp; |
-|:-|:-|
-| **Frame Interpolation** - _Restore Missing Frames, Reveal Hidden Motion_ | [[Frame Interpolation]] |
-| **Frame Search** - _Synthesize Between Frames At Precise Times_ | [[Frame Search]] |
-| **Video Inflation** - _Create Super Slow-Motion_ | [[Video Inflation]] |
-| **Resynthesize Video** - _Create a Complete Set of Replacement Frames_ | [[Resynthesize Video]] |
-| **Frame Restoration** - _Restore Adjacent Missing / Damaged_ | [[Frame Restoration]] |
-| **Video Blender** - _Project-Based Movie Restoration_ | [[Video Blender]] |
-| **File Conversion** - _Convert between PNG Sequences and Videos_ | [[Tools]] |
-| **Resequence Files** - _Renumber for Import into Video Editing Software_ | [[Resequence Files]] |
-| **Change FPS** - _Convert any FPS to any other FPS_ | [[Change FPS]] |
+| Features | &nbsp; | Wiki Page |
+|:-|:-|:-|
+| _**Frame Interpolation**_ | Restore Missing Frames, Reveal Hidden Motion | [[Frame Interpolation]] |
+| _**Frame Search**_ | Synthesize Between Frames At Precise Times | [[Frame Search]] |
+| _**Video Inflation**_ | Create Super Slow-Motion | [[Video Inflation]] |
+| _**Resynthesize Video**_ | Create a Complete Set of Replacement Frames | [[Resynthesize Video]] |
+| _**Frame Restoration**_ | Restore Adjacent Missing / Damaged | [[Frame Restoration]] |
+| _**Video Blender**_ | Project-Based Movie Restoration | [[Video Blender]] |
+| _**File Conversion**_ | Convert between PNG Sequences and Videos | [[Tools]] |
+| _**Resequence Files**_ | Renumber for Import into Video Editing Software | [[Resequence Files]] |
+| _**Change FPS**_ | Convert any FPS to any other FPS | [[Change FPS]] |
 
 * [[Installing VFIformer-WebUI]]
 * [[Using VFIformer-WebUI]]
