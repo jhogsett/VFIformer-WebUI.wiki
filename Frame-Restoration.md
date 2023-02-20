@@ -1,7 +1,8 @@
-![Screenshot_20230217_034108-900w](https://user-images.githubusercontent.com/825994/219825935-580d67f6-c2c0-49a0-a240-06a6bca1babc.PNG)
+![Screenshot_20230217_034108z-900w](https://user-images.githubusercontent.com/825994/219825935-580d67f6-c2c0-49a0-a240-06a6bca1babc.PNG)
 
-<img src="https://user-images.githubusercontent.com/825994/219827833-c60c4615-22dc-4ce5-aba3-9580b67ee67a.gif" width="400">
-<img src="https://user-images.githubusercontent.com/825994/219827610-c758257f-51fc-4bc0-8470-0d8d4c353ad0.gif" width="400">
+| <img src="https://user-images.githubusercontent.com/825994/219827833-c60c4615-22dc-4ce5-aba3-9580b67ee67a.gif" width="400"> | <img src="https://user-images.githubusercontent.com/825994/219827610-c758257f-51fc-4bc0-8470-0d8d4c353ad0.gif" width="400"> | 
+|:--:|:--:| 
+| Original - Damaged Frames | Replacement - Restored Frames |
 
 Frame Restoration uses Frame Search to create restored frames for a set of adjacent damaged ones
  - The count of damaged frames and a pair of outer clean frames are provided
