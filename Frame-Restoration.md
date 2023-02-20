@@ -4,26 +4,41 @@
 |:--:|:--:| 
 | Original - Damaged Frames | Replacement - Restored Frames |
 
-Frame Restoration uses Frame Search to create restored frames for a set of adjacent damaged ones
- - The count of damaged frames and a pair of outer clean frames are provided
- - Targeted interpolation is used to resynthesize a set of replacement frames at precise times
+## Uses
+
+- Recreate several adjacent _damaged_ or _missing_ frames
+
+## How it works
+
+1. Drag and drop, or click to upload _Frame Before Replacement Frames_ and _Frame After Replacement Frames_ PNG files
+1. Set _Frames to Restore_ to the exact number of needed replacement frames for accurate timing
+    - _Frame Search Times_ shows the fractional search times for the recreated frames
+1. Set _Search Precision_ per the desired timing accuracy
+    - Low is faster but can lead to repeated or poorly-timed frames
+    - High produces near-perfect results but takes a long time
+    - _Frame Search Times_ shows a warning if Search Precision is set too low
+1. _Predicted Matches_ shows estimates for the frame times based on _Frames to Restore_ and _Search Precision_
+    - Actual found frames may differ from predictions
+1. Click _Restore Frames_
+1. The _Animated Preview_ panel will show a GIF of the original and restored frames
+1. The _Download_ box gives access to
+    - Animated GIF
+    - ZIP of restored frames
+    - TXT report
 
 ## Important
 
 - Provide only CLEAN frames adjacent to the damaged ones
-    - The frames should not cross scenes
-    - Motion that is too fast may not produce good results
-- Set Frames to Restore to the exact number of needed replacement frames for accurate results
-- Frame Search Times shows the fractional search times for the restored frames
-    - Example with 4 frames:
-    - If there are 2 good frames A and D and 2 bad frames b and c:
-        - A---b---c---D
-        - Replacement frame B is 1/3 of the way between frames A and D
-        - Replacement frame C is 2/3 of the way between frames A and D
-        - Targeted Interpolation creates synthesized frames at these precise times
-- Set Search Precision to the search depth needed for accuracy
-    - Low Search Precision is faster but can lead to repeated or poorly-timed frames
-    - High Search Precision takes longer but can produce near-perfect results
-- Predicted Matches estimates the frame times based on Frames to Restore and Search Precision
-    - Actual found frames may differ from predictions
-    - A warning is displayed if Search Precision should be increased due to repeated frames
+
+## Understanding Frame Restoration
+
+**Example:** _Recreating 2 Missing Frames:_
+- B is the last good frame _before_, and A is the first good frame _after_ the missing frames
+    - `B---?---?---A`
+- Replacement frame X is 1/3 of the way between frames A and D
+    - `B---X-------A`
+- Replacement frame Y is 2/3 of the way between frames A and D
+    - `B-------Y---A`
+- _Frame Search_ divides down to _precisely_ timed frames
+    - In this case, reaching _precisely_ 1/3 and 2/3 is not possible
+    - _Search Precision_ is used to trade off time for the accuracy
