@@ -1,18 +1,49 @@
 
 ![Screenshot_20230217_031421-900w](https://user-images.githubusercontent.com/825994/219824616-7340049a-3bbd-44b1-a2c5-a80b6d2a8195.PNG)
 
-Divide the time between two frames to any depth, see an animation of result and download the new frames
+## Uses
 
-- Click the upper left panel or drag and drop a *before* frame
-- Do the same for the lower left panel, for an *after* frame
-  - sample images can be found in the `images` directory
-- Choose the number of splits
-  - The number of created "between" frames will be (2 ** splits - 1)
-  - A large split count will take a long time to complete
-  - 10 splits took > 8 minutes on my system with the example images
-- Click Interpolate
-  - When the split count is > 1, a progress bar is shown in the console window
-- When the process completes, an animated GIF shows the result of the interpolation
-- The original and generated PNG frames are saved in a sequentially numbered `run` directory within `output\interpolation`
-- The animated GIF preview file and a ZIP of the frames are also saved
-- The GIF, ZIP and a TXT file report are downloadable from the UI
+- Recreate a _damaged_ or _missing_ frame
+- Reveal _hidden motion_ between frames
+
+## How it works
+
+1. Drag and drop, or click to upload _Before Frame_ and _After Frame_ PNG files
+1. Set _Split Count_ to choose the number of new _Between Frames_
+    - Each _split_ doubles the frame count
+1. Click _Interpolate_
+1. The _Animated Preview_ panel will show a GIF of the original and newly created frames
+1. The _Download_ box gives access to
+    - Animated GIF
+    - ZIP of original and interpolated frames
+    - TXT report
+
+## Understanding Frame Interpolation
+
+**Example:** _1 Split Creates 1 New Frame:_
+- B is the _Before_ frame, A is the _After_ frame
+    - `B-------A`
+- X is the new frame, splitting the time between B and A @ 50%
+    - `B---X---A`
+
+**Example:** _3 Splits Create 7 New Frames:_
+- B is the _Before_ frame, A is the _After_ frame
+    - `B-------------------------------A`
+- X is the frame for the first split, dividing the time between B & A @ 50%
+    - `B---------------X---------------A`
+- Y & Y are the frames for the second split, dividing the times between B & X and X & A @ 25% and 75%
+    - `B-------Y-------X-------Y-------A`
+- Z, Z, Z & Z are the frames for the third split, dividing the times between B & Y, Y & X, X & Y, Y & A @ 12.5%, 37.5%, 62.5% and 87.5%
+    - `B---Z---Y---Z---X---Z---Y---Z---A`
+
+The number of interpolated frames is computed by this formula:
+- F=2**S-1, where
+- F is the count of interpolated frames
+- S is the split count
+
+Tip: It can help to think of time _intervals_ instead of _frames_
+- At first there's 1 time interval between the _before_ and _after_ frames
+- The first split divides time into 2 intervals, creating 1 interpolated frame
+- A second split divides those into 4 intervals, creating 2 interpolated frames
+- A third split divides those into 8 intervals, creating 4 interpolated frames
+- The resulting 8 intervals minus the original one equals 7 new intervals / frames
