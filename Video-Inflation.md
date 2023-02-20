@@ -1,6 +1,10 @@
 
 ![Screenshot_20230217_032156-900w](https://user-images.githubusercontent.com/825994/219825600-cbe90718-2213-4957-8bf9-c1118305fd0e.PNG)
 
+| [Demo of 32X Video Inflation with marked original frames](https://youtu.be/rOiALIN805w) | 
+|:--:| 
+| Example - Video Inflation (YouTube) |
+
 ## Uses
 - Create a _super-slow-motion_ video
 - Recover real-time video from a timelapse video or GIF
