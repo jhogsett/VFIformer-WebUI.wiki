@@ -21,5 +21,4 @@ The application can be started in any of these ways and the command prompt:
     * [[Resequence Files]] - Rename a PNG sequence for import into video editing software
     * [[Change FPS]] - Change the frame rate for a set of PNG video frames using targeted interpolation
     * [[Options]]
-        * [[Restart App]]
 
