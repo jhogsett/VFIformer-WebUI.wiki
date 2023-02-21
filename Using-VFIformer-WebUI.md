@@ -13,11 +13,11 @@ The application can be started in any of these ways and the command prompt:
 * [[Frame Restoration]] - Restore multiple adjacent bad frames using precision interpolation
 * [[Video Blender]] - Combine original and replacement frames to manually restore a video
 * [[Tools]]
-    * [[File Conversion]]
-        * [[MP4 to PNG]] - Convert MP4 video to PNG sequence
-        * [[PNG to MP4]] - Convert PNG sequence to MP4 video
-        * [[GIF to PNG]] - Convert GIF to PNG sequence
-        * [[PNG to GIF]] - Convert PNG sequence to GIF
+    * File Conversion
+        * [[MP4 to PNG Sequence]] - Convert MP4 video to PNG sequence
+        * [[PNG Sequence to MP4]] - Convert PNG sequence to MP4 video
+        * [[GIF to PNG Sequence]] - Convert GIF to PNG sequence
+        * [[PNG Sequence to GIF]] - Convert PNG sequence to GIF
     * [[Resequence Files]] - Rename a PNG sequence for import into video editing software
     * [[Change FPS]] - Change the frame rate for a set of PNG video frames using targeted interpolation
     * [[Options]]
