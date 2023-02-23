@@ -12,6 +12,7 @@
 | _**File Conversion**_ | Convert between PNG Sequences and Videos | [[Tools]] |
 | _**Resequence Files**_ | Renumber for Import into Video Editing Software | [[Resequence Files]] |
 | _**Change FPS**_ | Convert any FPS to any other FPS | [[Change FPS]] |
+| _**GIF to MP4**_ | Animated GIF to Video in One Click | [[GIF to MP4]] |
 
 * [[Installing VFIformer-WebUI]]
 * [[Installing Real-ESRGAN Add-On]]
