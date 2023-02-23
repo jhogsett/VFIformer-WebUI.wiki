@@ -14,6 +14,7 @@
 | _**Change FPS**_ | Convert any FPS to any other FPS | [[Change FPS]] |
 
 * [[Installing VFIformer-WebUI]]
+* [[Installing Real-ESRGAN Add-On]]
 * [[Using VFIformer-WebUI]]
 * [[Command Line Tools]]
 * [[App Configuration]]
