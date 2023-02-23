@@ -9,10 +9,10 @@
 | _**Resynthesize Video**_ | Create a Complete Set of Replacement Frames | [[Resynthesize Video]] |
 | _**Frame Restoration**_ | Restore Adjacent Missing / Damaged | [[Frame Restoration]] |
 | _**Video Blender**_ | Project-Based Movie Restoration | [[Video Blender]] |
+| _**GIF to MP4**_ | Animated GIF to Video in One Click | [[GIF to MP4]] |
 | _**File Conversion**_ | Convert between PNG Sequences and Videos | [[Tools]] |
 | _**Resequence Files**_ | Renumber for Import into Video Editing Software | [[Resequence Files]] |
 | _**Change FPS**_ | Convert any FPS to any other FPS | [[Change FPS]] |
-| _**GIF to MP4**_ | Animated GIF to Video in One Click | [[GIF to MP4]] |
 
 * [[Installing VFIformer-WebUI]]
 * [[Installing Real-ESRGAN Add-On]]
