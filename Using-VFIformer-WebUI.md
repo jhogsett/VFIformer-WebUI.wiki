@@ -15,6 +15,7 @@ The application can be started in any of these ways:
 * [[Resynthesize Video]] - Interpolate replacement frames from an entire video for use in movie restoration
 * [[Frame Restoration]] - Restore multiple adjacent bad frames using precision interpolation
 * [[Video Blender]] - Combine original and replacement frames to manually restore a video
+* [[GIF to MP4]] - Animated GIF to Video in One Click
 * [[Tools]]
     * File Conversion
         * [[MP4 to PNG Sequence]] - Convert MP4 video to PNG sequence
@@ -24,4 +25,3 @@ The application can be started in any of these ways:
     * [[Resequence Files]] - Rename a PNG sequence for import into video editing software
     * [[Change FPS]] - Change the frame rate for a set of PNG video frames using targeted interpolation
     * [[Options]]
-
