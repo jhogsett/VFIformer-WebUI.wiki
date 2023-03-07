@@ -1,16 +1,9 @@
-![GIF2MP4-900w](https://user-images.githubusercontent.com/825994/220792381-9cc7dfd7-b6a6-4d6f-99e4-6fdef9b8f8d9.PNG)
 
-
-
+![Screenshot 2023-03-06 162018](https://user-images.githubusercontent.com/825994/223294578-8ef477af-5ee7-4389-96d4-e6088072aa1f.png)
 
 | Example - Original GIF | Example - GIF to MP4 (frame size X2, frame rate X4) |
 |:--:|:--:|
 | ![http_t0 tagstat com_image03_0_21c475648484948484881505552](https://user-images.githubusercontent.com/825994/220933026-3fe6bf25-8be7-490e-a90b-85a151e6b156.gif) | https://user-images.githubusercontent.com/825994/220932548-d40b54b5-811b-4637-8adc-6bf26fdcc52b.mp4 |
-
-
-
-
-
 
 ## Uses
 - Recover the Original Video from an Animated GIF
