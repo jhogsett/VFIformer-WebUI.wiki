@@ -1,5 +1,7 @@
 ![Screenshot_20230217_045703-900w](https://user-images.githubusercontent.com/825994/220148188-3079bb7e-acb1-4963-a862-bc12ca45784c.PNG)
 
+**Change FPS** - Use _Frame Search_ to change frame rate by _Inserting_ and _Removing_ frames
+
 ## Uses
 - Convert a video from any FPS to any FPS
 - Create slow-motion video at any slow-down rate
