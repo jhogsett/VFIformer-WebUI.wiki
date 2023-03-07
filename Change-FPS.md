@@ -1,6 +1,6 @@
-![Screenshot_20230217_045703-900w](https://user-images.githubusercontent.com/825994/220148188-3079bb7e-acb1-4963-a862-bc12ca45784c.PNG)
+![Screenshot 2023-03-06 163353](https://user-images.githubusercontent.com/825994/223299542-6ebe566a-a3e3-4c69-a5e3-3d2b4effb484.png)
 
-## Uses
+# Uses
 - Convert a video from any FPS to any FPS
 - Create slow-motion video at any slow-down rate
 - Create time-lapse video at any speed-up rate
