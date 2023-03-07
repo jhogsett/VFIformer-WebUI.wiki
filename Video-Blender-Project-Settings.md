@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/825994/219828125-cee22cc8-c971-4b83-9bf8-cb14393ebc01.PNG">
+![Screenshot 2023-03-06 160206](https://user-images.githubusercontent.com/825994/223293772-8baf1e9d-bcf7-47e4-9270-37cc0b9bfbb8.png)
 
 ## Uses
 - Restore a movie, replacing damaged frames with resynthesized replacements
