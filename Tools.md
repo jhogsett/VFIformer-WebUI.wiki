@@ -3,12 +3,12 @@
 
 | Tools | &nbsp; |
 |:-|:-|
-| _File Conversion_ | &nbsp; |
 | [[MP4 to PNG Sequence]] | Convert a MP4 video to a PNG Sequence |
 | [[PNG Sequence to MP4]] | Convert a PNG Sequence to a MP4 Video |
 | [[GIF to PNG Sequence]] | Convert a GIF to a PNG Sequence |
 | [[PNG Sequence to GIF]] | Convert a PNG Sequence to a GIF |
 | [[Resequence Files]] | For Import into Video Editing Software |
 | [[Change FPS]] | Convert any FPS to any FPS |
-| [[Options]] | VFIformer WebUI App Options |
-
+| [[Resources]] | Relevant Online Links |
+| [[Options]] | Restart VFIformer WebUI |
+| [[Log Viewer]] | View Details of Interpolation Operations |
