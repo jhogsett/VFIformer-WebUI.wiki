@@ -1,5 +1,5 @@
 
-![Screenshot_20230217_032156-900w](https://user-images.githubusercontent.com/825994/219825600-cbe90718-2213-4957-8bf9-c1118305fd0e.PNG)
+![Screenshot 2023-03-06 160028](https://user-images.githubusercontent.com/825994/223293160-5915ad2c-6158-4389-b4d0-b2b782d264d1.png)
 
 | [Demo of 32X Video Inflation with marked original frames](https://youtu.be/rOiALIN805w) | 
 |:--:| 
