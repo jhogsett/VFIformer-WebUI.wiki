@@ -1,23 +1,25 @@
 ### VFIformer-WebUI 
 #### Advanced AI-Based Movie Restoration
 
-| Features | &nbsp; | Wiki Page |
-|:-|:-|:-|
-| _**Frame Interpolation**_ | Restore Missing Frames, Reveal Hidden Motion | [[Frame Interpolation]] |
-| _**Frame Search**_ | Synthesize Between Frames At Precise Times | [[Frame Search]] |
-| _**Video Inflation**_ | Create Super Slow-Motion | [[Video Inflation]] |
-| _**Resynthesize Video**_ | Create a Complete Set of Replacement Frames | [[Resynthesize Video]] |
-| _**Frame Restoration**_ | Restore Adjacent Missing / Damaged | [[Frame Restoration]] |
-| _**Video Blender**_ | Project-Based Movie Restoration | [[Video Blender]] |
-| _**GIF to MP4**_ | Animated GIF to Video in One Click | [[GIF to MP4]] |
-| _**File Conversion**_ | Convert between PNG Sequences and Videos | [[Tools]] |
-| _**Resequence Files**_ | Renumber for Import into Video Editing Software | [[Resequence Files]] |
-| _**Change FPS**_ | Convert any FPS to any other FPS | [[Change FPS]] |
+| Features | &nbsp; |
+|:-|:-|
+| [[Frame Interpolation]] | Restore Missing Frames, Reveal Hidden Motion |
+| [[Frame Search]] | Synthesize Between Frames At Precise Times |
+| [[Video Inflation]] | Create Super Slow-Motion |
+| [[Resynthesize Video]] | Create a Complete Set of Replacement Frames |
+| [[Frame Restoration]] | Restore Adjacent Missing / Damaged |
+| [[Video Blender]] | Project-Based Movie Restoration |
+| [[GIF to MP4]] | Animated GIF to Video in One Click |
+| [[Tools]] | Convert between Image and Video Formats |
+| [[Resequence Files]] | Renumber for Import into Video Editing Software |
+| [[Change FPS]] | Convert any FPS to any other FPS |
+| [[Upscale Frames]] | Use Real-ESRGAN to Enlarge and Denoise Frames |
 
-* [[Installing VFIformer-WebUI]]
-* [[Installing Real-ESRGAN Add-On]]
-* [[Using VFIformer-WebUI]]
-* [[Command Line Tools]]
-* [[App Configuration]]
-* [[FAQ]]
-
+| Getting Started |
+|:-|
+| [[Installing VFIformer-WebUI]] |
+| [[Installing Real-ESRGAN Add-On]] |
+| [[Using VFIformer-WebUI]] |
+| [[Command Line Tools]] |
+| [[App Configuration]] |
+| [[FAQ]] |
