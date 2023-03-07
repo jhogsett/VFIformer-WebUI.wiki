@@ -1,4 +1,4 @@
-![Screenshot_20230220_073129-900w](https://user-images.githubusercontent.com/825994/220147793-9de90021-b5ed-4a9d-97cb-8fb9def4cb6d.PNG)
+![Screenshot 2023-03-06 163122](https://user-images.githubusercontent.com/825994/223299641-2017c9de-fd61-4417-9d9b-83fb43cbed85.png)
 
 ## Uses
 - Prepare a PNG sequence for import into video editing software
