@@ -1,4 +1,6 @@
-![Screenshot_20230217_043445-900w](https://user-images.githubusercontent.com/825994/220150472-073f93fb-0b17-446b-841d-cd05c48949f7.PNG)
+
+![Screenshot 2023-03-06 162941](https://user-images.githubusercontent.com/825994/223295166-85d3081f-d388-4697-8753-5b460f39d353.png)
+
 
 ## How It Works
 1. Set _GIF File_ to the path and filename of a GIF file on this server for conversion
