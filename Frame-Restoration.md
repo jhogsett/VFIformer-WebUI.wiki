@@ -43,3 +43,4 @@
 - _Frame Search_ divides down to _precisely_ timed frames
     - In this case, reaching _precisely_ 1/3 and 2/3 is not possible
     - _Search Precision_ is used to trade off time for the accuracy
+
