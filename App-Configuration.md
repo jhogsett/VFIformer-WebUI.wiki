@@ -24,15 +24,17 @@
 
 ```YAML
 directories:
-  working: "./temp"
-  output_interpolation: "./output/interpolation"
-  output_inflation: "./output/inflation"
-  output_search: "./output/search"
-  output_resynthesis: "./output/resynthesis"
-  output_restoration: "./output/restoration"
-  output_blender: "./output/blender"
-  output_fps_change: "./output/fps_change"
-model: "./pretrained_models/pretrained_VFIformer/net_220.pth"
+  working: "temp"
+  output_interpolation: "output/interpolation"
+  output_inflation: "output/inflation"
+  output_search: "output/search"
+  output_resynthesis: "output/resynthesis"
+  output_restoration: "output/restoration"
+  output_blender: "output/blender"
+  output_fps_change: "output/fps_change"
+  output_upscaling: "output/upscaling"
+  output_gif_to_mp4: "output/gif_to_mp4"
+model: "pretrained_models/pretrained_VFIformer/net_220.pth"
 gpu_ids: "0"
 auto_launch_browser: True
 server_port: 7862
@@ -55,7 +57,7 @@ restoration_settings:
   create_zip: True
   create_txt: True
 blender_settings:
-  projects_file: "./video_blender_projects.csv"
+  projects_file: "video_blender_projects.csv"
   skip_frames: 100
   frame_fixer_depth: 31
   gif_duration: 1000
@@ -72,9 +74,22 @@ fps_change_settings:
   ending_fps: 30
   default_precision: 10
   max_precision: 60
+gif_to_mp4_settings:
+  resampling_precision: 10
+realesrgan_settings:
+  model_name: "RealESRGAN_x4plus"
+  fp32: True
+upscale_settings:
+  file_types:
+  - "png"
+  - "jpg"
+  - "gif"
+  - "bmp"
+logviewer_settings:
+  max_lines: 25
 user_interface:
-  tips_path: "./tips"
+  tips_path: "guide"
   theme: "default"
   css_file: "webui.css"
-  log_file: None # "./webui.log"
+  log_file: None
 ```
