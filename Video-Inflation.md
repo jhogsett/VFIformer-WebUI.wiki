@@ -5,8 +5,6 @@
 |:--:| 
 | Example - Video Inflation (YouTube) |
 
-**Video Inflation** - Use _Frame Interpolation_ to increase FPS for super-slow motion video
-
 ## Uses
 - Create a _super-slow-motion_ video
 - Recover real-time video from a timelapse video or GIF
