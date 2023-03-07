@@ -1,5 +1,5 @@
 
-![Screenshot_20230220_071417-900w](https://user-images.githubusercontent.com/825994/220144775-32b49686-d876-4b92-b6c7-999c9759ea4f.PNG)
+![Screenshot 2023-03-06 162334](https://user-images.githubusercontent.com/825994/223294876-bce84179-3dc8-4a4f-93bc-c17478027363.PNG)
 
 | Tools | &nbsp; |
 |:-|:-|
@@ -8,7 +8,6 @@
 | [[PNG Sequence to MP4]] | Convert a PNG Sequence to a MP4 Video |
 | [[GIF to PNG Sequence]] | Convert a GIF to a PNG Sequence |
 | [[PNG Sequence to GIF]] | Convert a PNG Sequence to a GIF |
-| _Other Tools_ | &nbsp; |
 | [[Resequence Files]] | For Import into Video Editing Software |
 | [[Change FPS]] | Convert any FPS to any FPS |
 | [[Options]] | VFIformer WebUI App Options |
