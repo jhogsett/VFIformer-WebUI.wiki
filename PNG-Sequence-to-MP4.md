@@ -1,4 +1,5 @@
-![Screenshot_20230217_042227-900w](https://user-images.githubusercontent.com/825994/220149990-5e0fe259-c76d-43fd-9e14-f3a991a417ea.PNG)
+
+![Screenshot 2023-03-06 162521](https://user-images.githubusercontent.com/825994/223295087-c61404e4-f0d4-4fef-a866-aa6431406bba.png)
 
 ## How It Works
 1. Set _PNG Files Path_ to a path on this server to the PNG files being converted
