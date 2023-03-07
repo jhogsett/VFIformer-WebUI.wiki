@@ -1,9 +1,6 @@
 
 ![Screenshot 2023-03-06 163708](https://user-images.githubusercontent.com/825994/223296734-d535b71b-7526-4cef-941a-c83bdc3bf20f.png)
 
-
-**Upscale Frames** - Use _Real-ESRGAN_ to Enlarge and Clean Frames
-
 ## Uses
 - Increase the size of video frames
 - Clean up dirty/deteriorated frames
