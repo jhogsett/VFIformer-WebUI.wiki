@@ -1,4 +1,4 @@
-![Screenshot_20230217_045758-900w](https://user-images.githubusercontent.com/825994/220148616-affef730-638e-43a6-8943-4096a74f6716.PNG)
+![Screenshot 2023-03-06 164142](https://user-images.githubusercontent.com/825994/224203612-132163d1-ad20-4863-8a83-bf2b7da4ab87.png)
 
 ## Restart App
 
