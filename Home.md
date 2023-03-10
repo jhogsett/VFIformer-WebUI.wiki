@@ -19,7 +19,7 @@
 |:-|
 | ℹ️[[Installing VFIformer-WebUI]] |
 | ℹ️[[Installing Real-ESRGAN Add-On]] |
-| ℹ️[[Using VFIformer-WebUI]] |
+| ℹ️[[Starting VFIformer WebUI]] |
 | ℹ️[[Command Line Tools]] |
 | ℹ️[[App Configuration]] |
 | ❓[[FAQ]] |
