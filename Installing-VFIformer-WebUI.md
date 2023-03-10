@@ -36,3 +36,9 @@
 4. If it's set up properly, the following command should write a new file `images/image1.png`
 
 `python interpolate.py`
+
+# Important
+
+### The Real-ESRGAN plug-in must also be installed to run the application
+
+See: [[Installing-Real-ESRGAN-Add-On]]
