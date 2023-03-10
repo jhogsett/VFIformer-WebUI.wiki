@@ -5,3 +5,7 @@
 2. Clone their repo to its own directory and follow their instructions for local setup
 3. Copy the `realesrgan` directory to your `VFIformer-WebUI` directory
 * The _Real-ESRGAN 4x+_ model (65MB) will automatically download on first use
+
+## Tip
+
+Specify a different _Real-ESRGAN_ model with the `realesrgan_settings:model_name` config.yaml setting
